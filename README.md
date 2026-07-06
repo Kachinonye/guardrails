@@ -1,34 +1,50 @@
-# Guardrails
+# 🛡️ Guardrails — Safe Linux File & Directory Management Utility
 
-**Guardrails** is a Bash script for managing files and directories on Linux systems. It provides a safe way to create, delete, and log all operations, helping system administrators automate routine tasks while keeping an audit trail.
+**Guardrails** is a Bash-based Linux administration utility that provides a safer way to create, delete, and manage files and directories while maintaining a complete audit trail of every operation.
 
----
-
-## Features
-
-* Create files and directories automatically
-* Delete files and directories safely
-* Logs all operations for auditing and monitoring
-* Easy to run and configure
-* Lightweight and portable across Linux distributions
+Designed as a practical Linux administration project, Guardrails combines filesystem management, logging, validation, and automation into a lightweight command-line tool suitable for everyday administrative tasks.
 
 ---
 
-## Installation
+## ✨ Features
 
-1. Clone the repository:
+* 📄 Create files safely
+* 📁 Create directories
+* 🗑️ Delete files securely
+* 📂 Delete directories
+* 📝 Log every operation with timestamps
+* 🛡️ Basic validation before performing destructive actions
+* ⚡ Lightweight and easy to deploy
+* 🐧 Compatible with most Linux distributions
 
-```bash
-git clone git@github.com:Kachinonye/guardrails.git
+---
+
+## 📂 Project Structure
+
+```text
+Guardrails/
+├── guardrails.sh
+├── logs/
+└── README.md
 ```
 
-2. Navigate to the project folder:
+---
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Kachinonye/guardrails.git
+```
+
+Navigate into the project:
 
 ```bash
 cd guardrails
 ```
 
-3. Make the script executable:
+Make the script executable:
 
 ```bash
 chmod +x guardrails.sh
@@ -36,32 +52,106 @@ chmod +x guardrails.sh
 
 ---
 
-## Usage
+## ▶️ Usage
 
-Run the script with:
+Run the utility:
 
 ```bash
 ./guardrails.sh
 ```
 
-* All creation and deletion actions are logged automatically.
-* You can schedule it using `cron` for regular automated tasks.
+Guardrails provides an interactive interface for managing files and directories while automatically recording each operation in an audit log.
 
 ---
 
-## Contributing
+## 📋 Supported Operations
 
-Contributions are welcome! Please submit pull requests or open issues to improve functionality or add features.
+Guardrails currently supports:
+
+* Create files
+* Delete files
+* Create directories
+* Delete directories
+* Automatic audit logging
+* Timestamped activity records
 
 ---
 
-## License
+## 📝 Audit Logging
 
-This project is open source and available under the MIT License.
+Every operation is recorded with timestamps, making it easier to:
+
+* Review administrative actions
+* Troubleshoot mistakes
+* Maintain an audit history
+* Track filesystem changes
+
+Example log entry:
+
+```text
+2026-07-06 14:35:12 | Created directory: /home/user/projects
+2026-07-06 14:40:51 | Deleted file: /home/user/test.sh
+```
 
 ---
 
-## Author
+## 💼 Skills Demonstrated
 
-Kachinonye
-GitHub: [https://github.com/Kachinonye](https://github.com/Kachinonye)
+This project showcases practical experience with:
+
+* Linux System Administration
+* Bash Shell Scripting
+* File System Management
+* Directory Management
+* Automation
+* Audit Logging
+* User Input Handling
+* Process Validation
+* Technical Documentation
+
+---
+
+## 🎯 Use Cases
+
+Guardrails is useful for:
+
+* Linux System Administrators
+* DevOps Engineers
+* Home Lab Environments
+* Linux Automation
+* Administrative File Operations
+* Bash Scripting Practice
+
+---
+
+## 🔮 Planned Enhancements
+
+Future releases may include:
+
+* Confirmation prompts for destructive actions
+* Recursive directory deletion
+* File permission management
+* Batch operations
+* Restore functionality
+* Configuration file support
+* Colorized terminal interface
+* JSON audit logs
+* HTML audit reports
+
+---
+
+## 👨‍💻 Author
+
+**Kachinonye Nmezi**
+
+Linux Administrator | Bash Automation Specialist | AWS Cloud Learner
+
+GitHub: https://github.com/Kachinonye
+
+LinkedIn: https://www.linkedin.com/in/kachinonye-nmezi-74170723b/
+
+---
+
+## 📜 License
+
+Licensed under the MIT License.
